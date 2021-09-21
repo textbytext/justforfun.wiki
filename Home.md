@@ -1,1 +1,1 @@
-Welcome to the justforfun wiki! 21
+Welcome to the justforfun wiki! 2
