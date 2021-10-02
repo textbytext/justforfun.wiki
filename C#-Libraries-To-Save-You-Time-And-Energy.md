@@ -1,32 +1,32 @@
 ### SharpZipLib
-[https://github.com/icsharpcode/SharpZipLib](link)
+[https://github.com/icsharpcode/SharpZipLib](https://github.com/icsharpcode/SharpZipLib)
 
 ### FluentEmail
-[https://github.com/lukencode/FluentEmail](link)
+[https://github.com/lukencode/FluentEmail](https://github.com/lukencode/FluentEmail)
 
 ### MailKit
-[https://github.com/jstedfast/MailKit](link)
+[https://github.com/jstedfast/MailKit](https://github.com/jstedfast/MailKit)
 
 ### Papercut SMTP
-[https://github.com/ChangemakerStudios](link)
+[https://github.com/ChangemakerStudios](https://github.com/ChangemakerStudios)
 
 ### EPPlus
-[https://github.com/EPPlusSoftware/EPPlus](link)
+[https://github.com/EPPlusSoftware/EPPlus](https://github.com/EPPlusSoftware/EPPlus)
 
 ### Hangfire
-[https://www.hangfire.io/](link)
+[https://www.hangfire.io](https://www.hangfire.io/)
 
 ### MassTransit
-[https://masstransit-project.com/](link)
+[https://masstransit-project.com](https://masstransit-project.com/)
 
 ### Polly
-[https://github.com/App-vNext/Polly](link)
+[https://github.com/App-vNext/Polly](ttps://github.com/App-vNext/Polly)
 
 ### Serilog
-[https://serilog.net/](link)
+[https://serilog.net](https://serilog.net)
 
 ### Seq
-[https://datalust.co/seq](link)
+[https://datalust.co/seq](https://datalust.co/seq)
 
 ### MediatR
-[https://github.com/jbogard/MediatR](link)
+[https://github.com/jbogard/MediatR](https://github.com/jbogard/MediatR)
