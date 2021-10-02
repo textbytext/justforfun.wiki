@@ -20,7 +20,7 @@
 [https://masstransit-project.com](https://masstransit-project.com/)
 
 ### Polly
-[https://github.com/App-vNext/Polly](ttps://github.com/App-vNext/Polly)
+[https://github.com/App-vNext/Polly](https://github.com/App-vNext/Polly)
 
 ### Serilog
 [https://serilog.net](https://serilog.net)
