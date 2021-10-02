@@ -1,2 +1,2 @@
-## C#
-[C# section](./C%23)
+## .Net/C#
+[.Net](./.Net)
