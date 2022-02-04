@@ -113,7 +113,7 @@
 </table>
 
 
-## ENG
+##ENG
 <table>
 <tr>
 <td></td>
@@ -125,107 +125,105 @@
 <tr>
 <td>JavaScript</td>
 <td>
-- Синтаксис, типы данных, приведение типов<br>
-- Контекст this, переопределение контекста<br>
-- Стрелочная и обычная функция<br>
-- Основы асинхронности<br>
-- Класс Promise и async / await<br>
-- Основы обработки ошибок<br>
+- Syntax, data types, type casting<br>
+- Context this, context override<br>
+- Arrow and regular function<br>
+- Fundamentals of asynchrony<br>
+- Promise class and async / await<br>
+- Basics of error handling<br>
 </td>
 <td>
-- Устройство event loop<br>
-- Классы, наследование, ООП<br>
-- Структуры данных, клонирование объектов<br>
-- Работа замыканий<br>
-- Видит corner-cases при написании кода<br>
-- Базовое знание RegEx<br>
+- Device event loop<br>
+- Classes, inheritance, OOP<br>
+- Data structures, object cloning<br>
+- Work of closures<br>
+- Sees corner-cases when writing code<br>
+- Basic knowledge of RegEx<br>
 </td>
 <td>
-- Прототипное наследование<br>
-- Паттерны программирования<br>
-- Итераторы, генераторы, символы<br>
+- Prototype inheritance<br>
+- Programming Patterns<br>
+- Iterators, generators, symbols<br>
 </td>
 </tr>
 
 <tr>
-<td>Браузеры</td>
+<td>Browsers</td>
 <td>
-- Обработка DOM-событий<br>
-- Предотвращение DOM-событий<br>
-- умение работать с localStorage<br>
+- Handling DOM events<br>
+- Preventing DOM events<br>
+- ability to work with localStorage<br>
 </td>
 <td>
-- Поддержка cross-browser, экспериментальные функции<br>
-- Понимание механизма всплытия и перехвата DOM-событий<br>
-- Оптимизация обработки событий на большом количестве элементов<br>
-- Умение работать с событиями формы и полей ввода<br>
+- Cross-browser support, experimental features<br>
+- Understanding the mechanism of bubbling and interception of DOM events<br>
+- Optimization of event processing on a large number of elements<br>
+- Ability to work with form and input field events<br>
 </td>
 <td>
-- Понимание как загружается и render страницы<br>
-- Понимает как browser выполняет код<br>
-- Комплексное понимание оптимизации web-applications<br>
+- Understanding how pages are loaded and rendered<br>
+- Understands how the browser executes the code<br>
+- Comprehensive understanding of web-applications optimization<br>
 - Service Worker<br>
 </td>
 </tr>
 
 <tr>
-<td>Сеть</td>
+<td>Network</td>
 <td>
-- Знает как сделать HTTP-запрос в браузере<br>
-- Знает как Сервер проставляет Cookie<br>
-- Понимает сто такое коды ответа сервера<br>
+- Knows how to make an HTTP request in a browser<br>
+- Knows how the Server sets the Cookie<br>
+- Understands one hundred such server response codes<br>
 </td>
 <td>
-- Знает структуру HTTP-запроса<br>
-- Понимает разницу между HTTP и HTTPs<br>
-- Понимает устройства CORS. Знает как их поддержать или обойти<br>
-- Знает про XSS уязвимость, понимает как избежать<br>
-- Понимает, что запросы могут кэшироваться<br>
-- Знает что такое REST API<br>
+- Knows the HTTP request structure<br>
+- Understands the difference between HTTP and HTTPs<br>
+- Understands CORS devices. Knows how to support or circumvent them<br>
+- Knows about XSS vulnerability, understands how to avoid<br>
+- Understands that requests can be cached<br>
+- Knows what is REST API<br>
 </td>
 <td>
-- Знание способов кэширования и cache invalidation<br>
-- Знание основных видов сетевых атак<br>
-- Знает протоколы передачи данных: tcp, udp, http, https, grpc, websocket<br>
-- Понимает основы механизмов авторизации: oAuth, Cookie, JWT ...<br>
+- Knowledge of caching methods and cache invalidation<br>
+- Knowledge of the main types of network attacks<br>
+- Knows data transfer protocols: tcp, udp, http, https, grpc, websocket<br>
+- Understands the basics of authorization mechanisms: oAuth, Cookie, JWT...<br>
 </td>
 </tr>
 
 <tr>
-<td>Вёрстка</td>
+<td>Layout</td>
 <td>
-- Синтаксис и основы: position, display<br>
-- Знание flexbox<br>
+- Syntax and basics: position, display<br>
+- Knowledge of flexbox<br>
 </td>
 <td>
-- Концепция adaptive/responsive<br>
-- Знание grids, box-model<br>
-- Семантика, базовая SEO-оптимизация<br>
-- CSS-препроцессоры<br>
+- The concept of adaptive/responsive<br>
+- Knowledge of grids, box-model<br>
+- Semantics, basic SEO-optimization<br>
+- CSS Preprocessors<br>
 </td>
 <td>
-- Концепция Accessability<br>
-- Концепция CSS-framework / UI Design-system<br>
+- Concept of Accessibility<br>
+- Concept CSS-framework / UI Design-system<br>
 </td>
 </tr>
 
 <tr>
 <td>Frameworks</td>
 <td>
-- Опыт работы с любым Framework<br>
-- Понимание жизненного цикла<br>
+- Experience with any Framework<br>
+- Understanding the life cycle<br>
 </td>
 <td>
-- Понимание работы VirtualDOM<br>
-- Знание способов оптимизации приложений<br>
-- Умение предотвращать ненужный рендеринг<br>
+- Understanding how VirtualDOM<br> works
+- Knowledge of how to optimize applications<br>
+- Ability to prevent unnecessary rendering<br>
 </td>
 <td>
-- Архитектура frontend application<br>
-- Понимание работы изоморфных приложений<br>
-- Знание вариантов реализации micro-frontend<br>
+- Architecture frontend application<br>
+- Understanding how isomorphic applications work<br>
+- Knowledge of micro-frontend implementation options
 </td>
 </tr>
 </table>
-
-
