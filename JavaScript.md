@@ -239,8 +239,8 @@
 Знание, что делают атрибуты prefetch, preload, autofocus;<br>
 Знание и понимание работы git;<br>
 Хорошее знание css3/html5;<br>
-Опыт работы с любым из SPA-фреймворков (Svelte, Angular, Vue.js, React, Ember, Polymer);<br>
-Опыт работы с любыми бэкенд-фреймворками и библиотеками (AdonisJS, Koa, Express, Nest, NodeJS).<br>
+Опыт работы с любым из SPA-фреймворков (Angular, Vue.js, React);<br>
+Опыт работы с любыми бэкенд-фреймворками и библиотеками (Express, Nest, NodeJS).<br>
 Опыт работы с SQL + NoSQL<br>
 
 Будет плюсом:<br>
@@ -258,8 +258,8 @@ Knowledge of the features of various browsers (IE11+ / Safari);<br>
 Knowing what the prefetch, preload, autofocus attributes do;<br>
 Knowledge and understanding of how git works;<br>
 Good knowledge of css3/html5;<br>
-Experience with any of the SPA frameworks (Svelte, Angular, Vue.js, React, Ember, Polymer);<br>
-Experience with any backend frameworks and libraries (AdonisJS, Koa, Express, Nest, NodeJS).<br>
+Experience with any of the SPA frameworks (Angular, Vue.js, React);<br>
+Experience with any backend frameworks and libraries (Express, Nest, NodeJS).<br>
 Experience with SQL + NoSQL<br>
 
 Will be a plus:<br>
