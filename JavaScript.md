@@ -228,3 +228,42 @@
 </td>
 </tr>
 </table>
+
+## Positions
+
+### JavaScript FullStack
+Мы ожидаем:
+Знание JavaScript (ECMA 5/6), понимание, как устроено прототипное наследование, зачем нужны замыкания и что такое контекст;
+Знание, что такое Reflow, Repaint, Event Loop, Microtask;
+Знание особенности различных браузеров (IE11+ / Safari);
+Знание, что делают атрибуты prefetch, preload, autofocus;
+Знание и понимание работы git;
+Хорошее знание css3/html5;
+Опыт работы с любым из SPA-фреймворков (Svelte, Angular, Vue.js, React, Ember, Polymer);
+Опыт работы с любыми бэкенд-фреймворками и библиотеками (AdonisJS, Koa, Express, Nest, NodeJS).
+Опыт работы с SQL + NoSQL
+
+Будет плюсом:
+Знание, что такое Virtual DOM (и для чего он нужен);
+Какие проблемы решают JS-фреймворки;
+Понимание различий монолитных и атомарных SPA;
+Знание TypeScript;
+Знание Jest для написания unit тестов и Wdio/Codecept для e2e-тестов.
+
+#### JavaScript FullStack Eng
+Knowledge of JavaScript (ECMA 5/6), understanding how prototypal inheritance works, why closures are needed and what context is;
+Knowledge of Reflow, Repaint, Event Loop, Microtask;
+Knowledge of the features of various browsers (IE11+ / Safari);
+Knowing what the prefetch, preload, autofocus attributes do;
+Knowledge and understanding of how git works;
+Good knowledge of css3/html5;
+Experience with any of the SPA frameworks (Svelte, Angular, Vue.js, React, Ember, Polymer);
+Experience with any backend frameworks and libraries (AdonisJS, Koa, Express, Nest, NodeJS).
+Experience with SQL + NoSQL
+
+Will be a plus:
+Knowledge of what Virtual DOM is (and what it is for);
+What problems do JS frameworks solve;
+Understanding the differences between monolithic and atomic SPAs;
+Knowledge of TypeScript;
+Knowledge of Jest for writing unit tests and Wdio/Codecept for e2e tests.
