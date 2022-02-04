@@ -268,3 +268,33 @@ What problems do JS frameworks solve;<br>
 Understanding the differences between monolithic and atomic SPAs;<br>
 Knowledge of TypeScript;<br>
 Knowledge of Jest for writing unit tests and Wdio/Codecept for e2e tests.<br>
+
+### JavaScript Frontend
+Требования:<br>
+Иметь реальный опыт работы front-end разработчиком от 3-х лет.<br>
+JS, HTML5, CSS3.<br>
+Опыт работы с классовыми компонентами и хуками React.<br>
+Опыт работы с Typescript, Webpack, git.<br>
+CSS-препроцессор SCSS.<br>
+Быть перфекционистом в лучшем значении этого слова. Каждая мелочь имеет значение, работу надо не просто сделать, а сделать на отлично.<br>
+
+Преимуществом будет:<br>
+Опыт работы с React Native, Redux<br>
+Опыт работы с Storybook, Lerna, Formik, Material UI<br>
+Опыт написания CRM-систем.<br>
+
+#### JavaScript Frontend Eng
+Requirements:<br>
+
+Have real experience as a front-end developer for at least 3 years.<br>
+JS, HTML5, CSS3.<br>
+Experience with React class components and hooks.<br>
+Experience with Typescript, Webpack, git.<br>
+CSS Preprocessor SCSS.<br>
+To be a perfectionist in the best sense of the word. Every little thing matters, the work must not just be done, but done perfectly.<br>
+
+**The advantage will be:<br>
+
+Experience with React Native, Redux<br>
+Experience with Storybook, Lerna, Formik, Material UI<br>
+Experience in writing CRM systems.<br>
