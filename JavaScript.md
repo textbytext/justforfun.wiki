@@ -293,8 +293,7 @@ Experience with Typescript, Webpack, git.<br>
 CSS Preprocessor SCSS.<br>
 To be a perfectionist in the best sense of the word. Every little thing matters, the work must not just be done, but done perfectly.<br>
 
-**The advantage will be:<br>
-
+The advantage will be:<br>
 Experience with React Native, Redux<br>
 Experience with Storybook, Lerna, Formik, Material UI<br>
 Experience in writing CRM systems.<br>
