@@ -1,3 +1,9 @@
+<style>
+.container-xl{
+max-width: 100%;
+}
+</style>
+
 <table>
 <tr>
 <td></td>
